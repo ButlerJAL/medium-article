@@ -26,7 +26,7 @@ a {
 }
 
 .banner {
-  background-image: url("/images/janosch-diggelmann-vXD0kxia76s-unsplash.jpg");
+  background-image: url("images/janosch-diggelmann-vXD0kxia76s-unsplash.jpg");
   background-size: cover;
   color: white;
   padding: clamp(50px, 5vw, 120px) 0;
